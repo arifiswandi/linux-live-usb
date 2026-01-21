@@ -1,0 +1,10 @@
+Package: hybrid-usb-bash
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: NamaAnda <email@anda.com>
+Depends: zenity, rsync, mksquashfs, parted, binutils, zstd, cpio, grub-pc, grub-efi-amd64-bin
+Description: Tool USB Hybrid berbasis Bash dan Zenity.
+ Aplikasi ini memberikan antarmuka grafis untuk membuat USB Live 
+ yang mendukung penyimpanan data persisten dan modul aplikasi.

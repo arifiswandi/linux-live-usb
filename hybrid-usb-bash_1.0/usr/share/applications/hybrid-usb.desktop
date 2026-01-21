@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Hybrid USB Maker (Bash)
+Comment=Buat USB Live dengan Zenity
+Exec=pkexec /usr/bin/hybrid-usb-tool
+Icon=drive-removable-media
+Terminal=false
+Type=Application
+Categories=System;Utility;
